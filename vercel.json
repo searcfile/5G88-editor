@@ -12,6 +12,19 @@
     }
   ],
   "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "5g88-main.vercel.app"
+        }
+      ],
+      "destination": "https://myproduction-v2-5g88myr1.vercel.app/",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     { "source": "/login", "destination": "/homepage/login/index.html" },
     { "source": "/main", "destination": "/homepage/main/index.html" },
